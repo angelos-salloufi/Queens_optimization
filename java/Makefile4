@@ -1,0 +1,12 @@
+JAVAC = javac
+JAVA = java
+TARGET = NQueens
+
+all:
+	$(JAVAC) $(TARGET).java
+
+run: all
+	$(JAVA) $(TARGET) 8 4
+
+clean:
+	rm -f *.class
